@@ -1,0 +1,1 @@
+console.log("SecureVault static files loaded");

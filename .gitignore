@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+instance/
+encryption/
+*.db
+*.key
+.env

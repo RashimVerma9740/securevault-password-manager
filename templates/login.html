@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Login - SecureVault{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+
+        <div class="card shadow-lg">
+            <div class="card-body p-4">
+
+                <h2 class="text-center mb-4">
+                    🔐 SecureVault Login
+                </h2>
+
+                <form method="POST">
+
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="username"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input
+                            type="password"
+                            class="form-control"
+                            name="password"
+                            required>
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-primary w-100">
+                        Login
+                    </button>
+
+                </form>
+
+                <hr>
+
+                <div class="text-center">
+                    Don't have an account?
+                    <a href="/register">Register</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
